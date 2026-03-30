@@ -1,0 +1,50 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+a{
+    text-decoration: none;
+    color: black;
+    font-size: xx-large;
+}
+
+.mobile{
+    margin-top: 20px;
+}
+.images{
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-evenly;
+}
+.records{
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+#studentTable{
+   padding: 5PX;
+   margin: 10px;
+   margin-bottom: 20px;
+}
+#myImg{
+    margin-bottom: 20px;
+}
+.btn{
+    border-radius: 30px;
+    padding: 15px;
+    background-color: rgba(27, 241, 159, 0.893);
+    margin-top: 20px;
+    margin-right: 10px;
+    border: 2px solid rgba(27, 241, 159, 0.893);
+}
+.count{
+    text-align: center;
+}
+#counter{
+    text-align: center;
+    font-size: xx-large;
+    margin-top: 20px;
+}
+.button{
+    display: flex;
+    justify-content: center;
+}

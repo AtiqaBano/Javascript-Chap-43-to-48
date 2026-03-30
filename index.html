@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div>
+<!--  Question no 01 -->
+        <a href="#" onclick="showalert()" >Click me</a>
+
+<!-- Question no 02 -->
+        <h1 class="mobile">Mobile phone lookup</h1>
+        <div class="images">
+       <img src="img1.jpg" onclick="showMsg()" width="150" alt="Phone 1">
+       <img src="img2.jpg" onclick="showMsg()" width="150" alt="Phone 2">
+       <img src="img3.jpg" onclick="showMsg()" width="150" alt="Phone 3">
+       <img src="img4.jpg" onclick="showMsg()" width="150" alt="Phone 4">
+
+        </div>
+<!-- Question no 03 -->
+<h2 class="records">Student Records</h2>
+
+<table border="1" id="studentTable">
+    <tr>
+        <th>Name</th>
+        <th>Class</th>
+        <th>Action</th>
+    </tr>
+
+    <tr>
+        <td>Ali</td>
+        <td>10</td>
+        <td><button onclick="deleteRow(this)">Delete</button></td>
+    </tr>
+
+    <tr>
+        <td>Ahmed</td>
+        <td>9</td>
+        <td><button onclick="deleteRow(this)">Delete</button></td>
+    </tr>
+
+    <tr>
+        <td>Sara</td>
+        <td>8</td>
+        <td><button onclick="deleteRow(this)">Delete</button></td>
+    </tr>
+
+    <tr>
+        <td>Ayesha</td>
+        <td>7</td>
+        <td><button onclick="deleteRow(this)">Delete</button></td>
+    </tr>
+</table>
+
+<!-- Question no 04 -->
+<img src="img1.jpg" width="200"
+onmouseover="changeImage()"
+onmouseout="originalImage()" id="myImg">
+
+<!-- Question no 05 -->
+<h1 class="count">Counter</h1>
+<h2 id="counter">0</h2>
+<div class="button">
+<button class="btn" onclick="increase()">Increase</button>
+<button class="btn" onclick="decrease()">Decrease</button></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
